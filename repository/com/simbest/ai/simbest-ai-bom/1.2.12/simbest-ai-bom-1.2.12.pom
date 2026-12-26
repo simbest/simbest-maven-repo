@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.simbest.ai</groupId>
+    <artifactId>simbest-ai-bom</artifactId>
+    <version>1.2.12</version>
+    <packaging>pom</packaging>
+
+    <name>simbest-ai-bom</name>
+    <description>Simbest AI 稳定内核 Bill of Materials（仅管理内核制品，独立于运行时应用版本）</description>
+
+    <properties>
+        <simbest.kernel.version>1.2.12</simbest.kernel.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-ai-orguser</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-ai-governance-api</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-ai-governance-core</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-core</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-brain</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-uiue</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-orm</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-web</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-controlplane</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-cache</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-session</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-auth</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-log</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-trans</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-file</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-file-s3</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-test</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-excel</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-config</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-job</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-id</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-id-mybatis-plus</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-datascope</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-message</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-message-sms4j</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-message-email</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-crypto</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-websocket</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-api-config</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-social</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-idempotent</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-starter-outbox</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-flow-client</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-flow-app-support</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-plugin-system</artifactId><version>${simbest.kernel.version}</version></dependency>
+            <dependency><groupId>com.simbest.ai</groupId><artifactId>simbest-plugin-message</artifactId><version>${simbest.kernel.version}</version></dependency>
+        </dependencies>
+    </dependencyManagement>
+</project>

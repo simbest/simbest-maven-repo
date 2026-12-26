@@ -3,10 +3,11 @@
   <groupId>com.simbest.ai</groupId>
   <artifactId>simbest-starter-uiue</artifactId>
   <versioning>
-    <release>1.2.10</release>
+    <release>1.2.12</release>
     <versions>
       <version>1.2.10</version>
+      <version>1.2.12</version>
     </versions>
-    <lastUpdated>20261222070740</lastUpdated>
+    <lastUpdated>20261226020744</lastUpdated>
   </versioning>
 </metadata>

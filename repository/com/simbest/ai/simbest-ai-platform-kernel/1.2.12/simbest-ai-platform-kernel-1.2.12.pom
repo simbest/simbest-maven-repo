@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.simbest.ai</groupId>
+    <artifactId>simbest-ai-platform-kernel</artifactId>
+    <version>${revision}</version>
+    <packaging>pom</packaging>
+
+    <name>simbest-ai-platform-kernel</name>
+    <description>稳定内核独立聚合器（BOM / Parent / OrgUser / Starters / Plugins / Flow / Governance API &amp; Core）</description>
+
+    <properties>
+        <revision>1.2.12</revision>
+    </properties>
+
+    <modules>
+        <module>simbest-ai-parent</module>
+        <module>simbest-ai-bom</module>
+        <module>simbest-ai-governance/simbest-ai-governance-api</module>
+        <module>simbest-ai-governance/simbest-ai-governance-core</module>
+        <module>simbest-ai-cores</module>
+    </modules>
+</project>
